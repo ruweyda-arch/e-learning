@@ -1,0 +1,365 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.nav-item a{
+    list-style: none;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+}
+
+
+.educo-navbar {
+  background-color:  #368b6e;
+  padding: 12px 0;
+}
+
+.nav-link {
+  color: #111;
+  font-weight: 500;
+}
+
+.login-link {
+  color: #111;
+  text-decoration: none;
+}
+
+.signin-btn {
+  background: #1f2937;
+  color: white;
+  border-radius: 10px;
+  padding: 6px 16px;
+}
+
+span{
+    color: white;
+}
+ 
+ main{
+    
+      
+      background-color: white;
+ }
+
+
+ section{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    height: 96vh;
+    width: 100%;
+    background-color:  #368b6e;
+    
+ }
+.hero-right img{
+    width: 300px;
+    height: auto;
+    border-radius: 20%;
+    margin-left: 150%;
+
+}
+ 
+
+.features {
+  background: #0f172a;
+  padding: 40px 0;
+ /* margin-top: 10%; */
+ margin-bottom: 6%;
+}
+
+.icon-box {
+  width: 80px;
+  height: 50px;
+  background: #1e293b;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  
+}
+.icon-box i {
+  color: #7ccf9a;
+}
+
+.features h6 {
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.features p {
+  font-size: 14px;
+  color: #cbd5e1;
+}
+.rate{
+    display: flex;
+    justify-content: space-around;
+   background-color:  #2f7d62;
+    padding: 20px 0;
+    opacity: 0.9;
+}
+
+.Box1{
+    width: 280px;
+    height: 280px;
+    background-color: #000000;
+    border-radius: 10px;
+    margin: 20px;
+    border: 6px solid #000000;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+}
+ 
+.Box2{
+    width: 250px;
+    height:250px;
+    background-color: #000000;
+    border-radius: 10px;
+    margin: 20px;
+    border: 6px solid #000000;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+}
+
+.Box3{
+    width: 230px;
+    height: 230px;
+    background-color: #000000;
+    border-radius: 10px;
+    margin: 20px;
+    border: 6px solid #000000;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+}
+
+.Box4{
+    width: 210px;
+    height: 210px;
+    background-color: #000000;
+    border-radius: 10px;
+    margin: 20px;
+    border: 6px solid #000000;
+    color: white;
+    padding: 10px;
+    font-size: medium;
+}  
+
+#star{
+
+    margin-top: 15px;
+    font-size: medium;
+    display: flex;
+    align-items: end;
+    padding-left: 70%;
+    padding-top: 30px;
+}
+
+#star2{
+
+    margin-top: 15px;
+    font-size: medium;
+    display: flex;
+    align-items: end;
+    padding-left: 60%;
+    margin-top: -10px;
+}
+#star3{
+
+    margin-top: 15px;
+    font-size: medium;
+    display: flex;
+    align-items: end;
+    padding-left: 60%;
+  margin-top: -20px;
+}
+
+
+
+
+
+
+
+
+
+.Box1  i{
+    color: #fbbf24;
+}
+.Box2  i{
+    color: #fbbf24;
+}
+.Box3  i{
+    color: #fbbf24;
+}
+.Box4  i{
+    color: #fbbf24;
+}
+ 
+.educo-navbar i{
+    font-size: larger;
+    padding-right: 40px;
+    
+}
+
+.content-feedback p {
+    color: gray;
+    font-size: small;
+
+}
+ 
+/* .container1{
+    margin-top: 5%;
+      background: #7ccf9a;
+      
+       
+
+} */
+
+ 
+
+#cards{
+  
+  align-items: center;
+  gap: 20px;
+}
+
+.container6 {
+  background-color:  #368b6e;
+  border-radius: 16px
+}
+
+footer {
+      background-image: linear-gradient( to top left, rgb(49, 43, 43) ,   #2f7d62
+      );
+       
+      padding: 30px 50px;
+    }
+/* menu icon default hiddenka */
+   #bar::after {
+  content: "\f0c9"; /* Font Awesome bars */
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 22px;
+  color: #111;
+  cursor: pointer;
+  display: none;
+} 
+
+    
+
+
+
+
+ /* ===============================
+   RESPONSIVE DESIGN ONLY
+   (NO ANIMATION)
+================================ */
+
+/* ---------- Tablets (max 992px) ---------- */
+@media (max-width: 992px) {
+
+  section {
+    flex-direction: column;
+    text-align: center;
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .hero-right img {
+    margin-left: 0;
+    margin-top: 30px;
+    width: 260px;
+  }
+
+  .features .row > div {
+    margin-bottom: 25px;
+  }
+
+  .rate {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .rate h4 {
+    width: 45%;
+  }
+
+  .d-flex.justify-content-around {
+    flex-wrap: wrap;
+  }
+}
+
+
+/* ---------- Mobile (max 768px) ---------- */
+@media (max-width: 768px) {
+
+  .nav {
+    display: none;
+  }
+
+  .educo-navbar .container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero-left h1 {
+    font-size: 32px;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+  }
+
+  .hero-right img {
+    width: 220px;
+  }
+
+  .Box1,
+  .Box2,
+  .Box3,
+  .Box4 {
+    width: 90%;
+    height: auto;
+  }
+
+  .rate h4 {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .container .row .col-3 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  footer .row {
+    text-align: center;
+  }
+}
+
+
+/* ---------- Small Mobile (max 480px) ---------- */
+@media (max-width: 480px) {
+
+  .hero-left h1 {
+    font-size: 26px;
+  }
+
+  input.form-control {
+    width: 100% !important;
+  }
+
+  .signin-btn {
+    width: 100%;
+  }
+
+  .container6 .d-flex {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+

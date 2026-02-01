@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Educo - Online Learning</title>
+    <!-- Bootstrap 5 CSS -->    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --edu-green: #0a5d3e;
+            --edu-light-green: #14a06d;
+            --edu-bg-light: #f8f9fa; 
+        }
+
+        body { font-family: 'Inter', sans-serif; color: #333; }
+
+        /* Navbar */
+        .navbar-brand { font-weight: 800; font-size: 1.5rem; color: var(--edu-green) !important; }
+        .nav-link { font-weight: 500; color: #333 !important; margin: 0 10px; }
+        .btn-signin { background-color: #000; color: #fff; border-radius: 5px; padding: 8px 20px; }
+
+        /* Hero Section */
+        .hero-banner {
+            background-color: var(--edu-green);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Expertise Section */
+        .expertise-img-stack { position: relative; }
+        .experience-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border: 2px dashed #ff4a4a;
+        }
+        .experience-badge span { display: block; font-weight: bold; font-size: 1.5rem; color: #ff4a4a; }
+        .btn-admission { background-color: var(--edu-light-green); color: white; border-radius: 25px; padding: 10px 25px; border: none; }
+
+        /* Stats Bar */
+        .stats-bar {
+            background-color: var(--edu-green);
+            color: white;
+            border-radius: 50px;
+            padding: 30px;
+            margin-top: -40px;
+            position: relative;
+            z-index: 10;        }
+        .stat-item i { font-size: 1.5rem; margin-right: 10px; opacity: 0.8; }
+        .stat-item h4 { margin: 0; font-weight: 700; }
+
+        /* Testimonials */
+        .testimonial-section { padding: 80px 0; background: url('https://upload.wikimedia.org/wikipedia/commons/e/ec/World_map_blank_without_borders.svg') no-repeat center; background-size: contain; }
+        .testimonial-card {
+            border: 1px solid #eee;
+            border-radius: 15px;
+            padding: 30px;
+            height: 100%;
+            background: white;
+        }
+        .quote-icon { color: #ddd; font-size: 2rem; margin-bottom: 15px; }
+        .author-info h6 { margin-bottom: 2px; color: var(--edu-green); }
+        .author-info span { font-size: 0.8rem; color: #777; }
+
+        /* Footer */
+        footer { background: linear-gradient(to right, #0a4d34, #146b4a); color: rgba(255,255,255,0.8); padding: 60px 0 20px; }
+        .footer-logo { color: white; font-weight: 800; font-size: 1.8rem; margin-bottom: 20px; display: block; text-decoration: none; }
+        .footer-links { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }        .footer-links a { color: rgba(255,255,255,0.8); text-decoration: none; }
+        .social-icons a { color: white; margin-left: 15px; font-size: 1.1rem; opacity: 0.8; }
+        .footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); margin-top: 40px; padding-top: 20px; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-layer-group me-2"></i>Educo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <a href="#" class="me-3 text-dark text-decoration-none"><i class="far fa-user-circle me-1"></i> Login</a>
+                    <button class="btn btn-signin">Sign In</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="container">
+            <h1 class="display-5 fw-bold">OUR BLOG</h1>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="expertise-img-stack">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" class="img-fluid rounded shadow" alt="Students">
+                        <div class="experience-badge">
+                            <span>35+</span>
+                            <small>Years Experience</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <span class="text-uppercase text-muted fw-bold small">About Us</span>
+                    <h2 class="fw-bold my-3">Benefit From Our Online Learning Expertise Earn Professional</h2>
+                    <p class="text-muted mb-4">Benefit from our online learning expertise and earn professional skills that boost your career.</p>
+                    <div class="row mb-4">
+                        <div class="col-6">
+                            <h6 class="fw-bold">OUR MISSION</h6>
+                            <p class="small text-muted">Our mission is to make learning easy and accessible for everyone.</p>
+                        </div>                        <div class="col-6">
+                            <h6 class="fw-bold">OUR VISION</h6>                            <p class="small text-muted">Our vision is to become a leading platform for online learning.</p>
+                        </div>
+                    </div>
+                    <button class="btn btn-admission">Admission Open <i class="fas fa-arrow-right ms-2"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <div class="container">
+        <div class="stats-bar">
+            <div class="row text-center gy-4">
+                <div class="col-md-3 col-6">
+                    <div class="stat-item d-flex align-items-center justify-content-center">
+                        <i class="fas fa-user-graduate"></i>
+                        <div class="text-start">
+                            <h4>3K+</h4>
+                            <small>Successfully Trained</small>
+                        </div>                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item d-flex align-items-center justify-content-center">
+                        <i class="fas fa-book-open"></i>
+                        <div class="text-start">
+                            <h4>15K+</h4>
+                            <small>Classes Completed</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item d-flex align-items-center justify-content-center">
+                        <i class="fas fa-smile"></i>
+                        <div class="text-start">
+                            <h4>97K+</h4>
+                            <small>Satisfaction Rate</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item d-flex align-items-center justify-content-center">
+                        <i class="fas fa-users"></i>
+                        <div class="text-start">
+                            <h4>12K+</h4>
+                            <small>Students Community</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonial-section">
+        <div class="container text-center">
+            <span class="text-uppercase text-edu-light fw-bold small" style="color: var(--edu-light-green);">Testimonials</span>
+            <h2 class="fw-bold mb-5 mt-2">Creating A Community Of<br>Life Long Learners.</h2>
+            <div class="row g-4 text-start">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="text-muted small">I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system.</p>
+                        <div class="author-info mt-4">
+                            <h6>Hassan</h6>
+                            <span>CEO at Educo-it</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="text-muted small">This online education website makes learning so easy and enjoyable - I can study anytime without stress!</p>
+                        <div class="author-info mt-4">
+                            <h6>Quasim</h6>
+                            <span>CEO at Educo-it</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <i class="fas fa-quote-left quote-icon"></i>
+                        <p class="text-muted small">My child has improved a lot since using this platform - it's flexible, educational, and very user-friendly.</p>
+                        <div class="author-info mt-4">
+                            <h6>ayanle</h6>
+                            <span>CEO at Educo-it</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <a href="#" class="footer-logo"><i class="fas fa-layer-group me-2"></i>Educo</a>
+                    <p class="pe-lg-5">An online education website provides students with access to learning materials and courses from anywhere at any time.</p>
+                </div>
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h5 class="text-white mb-4">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Course</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 text-lg-end">
+                    <h5 class="text-white mb-4">Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-behance"></i></a>
+                    </div>                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p class="mb-0">Copyright © 2025 - FutureGate University / Educo</p>
+            </div>
+        </div>    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>```
